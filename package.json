@@ -1,0 +1,19 @@
+{
+  "name": "github-sponsors-feature-gate-example",
+  "version": "1.0.0",
+  "description": "Example code for checking GitHub Sponsors status and gating features",
+  "main": "server/check-sponsor.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "github",
+    "sponsors",
+    "feature-gate",
+    "graphql"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
